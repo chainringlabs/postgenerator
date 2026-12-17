@@ -4,8 +4,6 @@
 .env.local
 !.env.example
 
-.python-version
-
 # Personal data (profile, corpus, drafts, voice profile)
 data/
 

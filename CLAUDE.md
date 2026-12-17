@@ -6,7 +6,7 @@ Self-hosted LinkedIn post generator. One run = topic → research → write → 
 voice profile so later drafts sound more like the author.
 
 ## Tech Stack
-- Language: Python 3.14 (uv-managed venv in `.venv/`)
+- Language: Python 3.15, pinned in `.python-version` to match the base image (uv-managed venv in `.venv/`)
 - LLM: Anthropic SDK (`anthropic` 1.x), Claude Opus 5 by default, structured outputs via Pydantic
 - Web: FastAPI + Jinja2 (server-rendered, no JS framework)
 - Storage: SQLite (stdlib) + markdown files under `data/`
