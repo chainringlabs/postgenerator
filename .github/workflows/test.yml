@@ -13,7 +13,7 @@ jobs:
     name: Lint
     permissions:
       contents: read
-    uses: chainringlabs/ci/.github/workflows/workflow-lint.yml@561ed5a43b051054886b1a1c4ddff89481d2ac81 # v2.4.2
+    uses: chainringlabs/ci/.github/workflows/workflow-lint.yml@d11b9f4ead4cae049011bb2b73f0668a68164503 # v2.5.0
 
   lint:
     name: Lint and type check
@@ -32,8 +32,8 @@ jobs:
           enable-cache: true
           cache-dependency-glob: "uv.lock"
 
-      - name: Set up Python
-        run: uv python install 3.14
+      - name: Install the pinned Python (.python-version)
+        run: uv python install
 
       - name: Sync dependencies
         run: uv sync --frozen
@@ -64,8 +64,8 @@ jobs:
           enable-cache: true
           cache-dependency-glob: "uv.lock"
 
-      - name: Set up Python
-        run: uv python install 3.14
+      - name: Install the pinned Python (.python-version)
+        run: uv python install
 
       - name: Sync dependencies
         run: uv sync --frozen
